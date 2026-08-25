@@ -190,6 +190,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Metoro](https://github.com/metoro-io/metoro-mcp-server)** - Query and interact with kubernetes environments monitored by Metoro
 - **[Milvus](https://github.com/zilliztech/mcp-server-milvus)** - Search, Query and interact with data in your Milvus Vector Database.
 - **[MotherDuck](https://github.com/motherduckdb/mcp-server-motherduck)** - Query and analyze data with MotherDuck and local DuckDB
+- **[Munchausen Lab](https://github.com/MunchausenGrup/mcp-crypto-analytics)** - Pay-per-call crypto analytics MCP: real-time BTC/ETH/SOL prices (free tier), market quotes, EVM token rug-pull safety scores, LLM fact-checking and research reports. Paid tools settle via x402 (USDC on Base), no signup. Remote: https://munchausen-mcp.munlab.workers.dev/mcp
 - **[Mureka](https://github.com/SkyworkAI/Mureka-mcp)** - generate lyrics, song and background music(instrumental)
 - **[Mux](https://github.com/muxinc/mux-node-sdk/tree/master/packages/mcp-server)** - [Mux](https://www.mux.com) is a video API for developers. With Mux's official MCP you can upload videos, create live streams, generate thumbnails, add captions, manage playback policies, dig through engagement data, monitor video performance, and more.
 - **[Needle](https://github.com/needle-ai/needle-mcp)** - Production-ready RAG out of the box to search and retrieve data from your own documents.
